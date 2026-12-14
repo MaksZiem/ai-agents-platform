@@ -26,3 +26,10 @@ frontend/.agents/
 
 # Private deployment notes
 DEPLOY.md
+
+/CLAUDE.md
+/PRODUCT.md
+/.claude/
+/.impeccable/
+/frontend/AGENTS.md
+/frontend/CLAUDE.md
